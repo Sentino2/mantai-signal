@@ -1,0 +1,13 @@
+---
+title: "Azimuth Pointing and Momentum Management for a Lightweight High-Altitude Balloon Payload"
+date: 2026-11-25T18:02:05+00:00
+source: "arXiv"
+source_url: "https://arxiv.org/abs/2611.34817v1"
+ext_id: "arxiv:2611.34817v1"
+tags: ["hardware", "traction"]
+summary: "The ALTAIR (Airborne Laser for Telescopic Atmospheric Interference Reduction) project provides photometric calibration for ground-based telescopes by flying an integrating sphere as an artificial star-like calibration source on a high-altitude balloon. Because the angular distribution of light from the exit port of the sphere is approximately Lambertian, the payload must keep its azimuth within $\"
+---
+
+The ALTAIR (Airborne Laser for Telescopic Atmospheric Interference Reduction) project provides photometric calibration for ground-based telescopes by flying an integrating sphere as an artificial star-like calibration source on a high-altitude balloon. Because the angular distribution of light from the exit port of the sphere is approximately Lambertian, the payload must keep its azimuth within $\pm8^\circ$ of the telescope line of sight. This condition bounds the fractional difference in light intensity from that along the exit-port normal to below 1%. The bound must be held for at least 30 s at a time. This paper presents a pointing architecture that combines passive stabilization, onboard attitude determination, and active azimuth control using a momentum wheel, with active desaturation through a second motor at the flight-train pivot. Carbon-fiber inertial booms reduce off-axis pendulating motion sufficiently for azimuth control to be treated independently. Attitude is determined by onboard fusion of rate gyro, accelerometer, magnetometer, and dual-antenna GNSS carrier-phase measurements. A high-fidelity simulation of the payload, including motor dynamics and limits, sensor noise, and wind disturbances generated from flight data, is used to size actuators and tune the control loops. The payload avionics, flight software, power management, controls, and real-time ground telemetry systems are developed in-house. The system is evaluated through ground testing, simulation, and two flights. With the momentum wheel alone, 53 intervals of 30 s pointing within $\pm8^\circ$ of the target azimuth are recorded during ascent, with a root-mean-square error (RMSE) of $3.7^\circ$, and the longest uninterrupted window lasts 7 min 55 s with $5^\circ$ of pointing RMSE. Simulation results suggest significant performance improvements from adding a pivot motor for momentum management.
+
+[Read the original at arXiv →](https://arxiv.org/abs/2611.34817v1)

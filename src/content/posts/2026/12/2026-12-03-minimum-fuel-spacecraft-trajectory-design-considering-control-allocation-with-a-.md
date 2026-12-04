@@ -1,0 +1,13 @@
+---
+title: "Minimum-Fuel Spacecraft Trajectory Design Considering Control Allocation with a Constrained Pointing Profile"
+date: 2026-12-03T15:25:44+00:00
+source: "arXiv"
+source_url: "https://arxiv.org/abs/2612.05903v1"
+ext_id: "arxiv:2612.05903v1"
+tags: ["hardware"]
+summary: "This paper considers the design of minimum-fuel spacecraft trajectories that maintain an inertial sensor boresight pointing direction and considers the required actuator allocation for a given geometry of thrusters and reaction wheels. In traditional approaches to spacecraft trajectory design, the trajectory is sequentially refined by increasing the fidelity through an iterative process: first sol"
+---
+
+This paper considers the design of minimum-fuel spacecraft trajectories that maintain an inertial sensor boresight pointing direction and considers the required actuator allocation for a given geometry of thrusters and reaction wheels. In traditional approaches to spacecraft trajectory design, the trajectory is sequentially refined by increasing the fidelity through an iterative process: first solving Lambert's problem with impulsive burns, then computing a finite-burn solution, and allocating controls. At the control allocation stage, actuator commands such as thrust magnitudes, burn times, and reaction wheel torques are computed to achieve the finite-burn force time-history. However, when considering the orientation of the spacecraft and its thruster arrangement the amount of propellant consumed may be larger than predicted by the finite-burn. This deviation in the mass impacts how accurately the spacecraft reaches the desired terminal state. Moreover, certain inertial thrust directions can only be achieved when the spacecraft is in particular orientations, leading to a thrust shortfall where pointing constraints prohibit achieving the finite-burn reference. This work presents two approaches for solving the trajectory optimization problem while addressing the above concerns. In the first approach, the sequential strategy is used; however, an orientation-aware outer loop iteratively refines the maximum thrust used by the finite burn solver until constraints are met. In the second approach, the control allocation and constraints are incorporated directly into the optimizer. The two approaches are demonstrated through Hohmann transfer examples with varying boresight pointing direction. The first approach trades fast compute times and small positional error by burning more propellant. The second approach has longer compute times, no position error, and burns less propellant.
+
+[Read the original at arXiv →](https://arxiv.org/abs/2612.05903v1)

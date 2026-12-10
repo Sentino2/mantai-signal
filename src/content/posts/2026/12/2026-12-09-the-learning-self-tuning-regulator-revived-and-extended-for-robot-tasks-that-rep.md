@@ -1,0 +1,13 @@
+---
+title: "The Learning Self-Tuning Regulator Revived and Extended for Robot Tasks That Repeat but Not Exactly"
+date: 2026-12-09T18:08:19+00:00
+source: "arXiv"
+source_url: "https://arxiv.org/abs/2612.15397v1"
+ext_id: "arxiv:2612.15397v1"
+tags: ["hardware", "models"]
+summary: "Robots repeat their tasks, but rarely identically. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al. (1990, 1993) learns a local model of the robot at every sampling instant across the repetitions. It was tested then on a piezoelectric actuator, when computers allowed only limited simulation. This paper revives it, with simulations at scale and bounds. It introduces the Extended LSTR "
+---
+
+Robots repeat their tasks, but rarely identically. The Learning Self-Tuning Regulator (LSTR) of Li, Beigi, et al. (1990, 1993) learns a local model of the robot at every sampling instant across the repetitions. It was tested then on a piezoelectric actuator, when computers allowed only limited simulation. This paper revives it, with simulations at scale and bounds. It introduces the Extended LSTR (ELSTR), which also learns along the sampling instants, fusing the two priors by covariance intersection, and its hybrid start, the H-ELSTR. Every regulator sets its own gain.   Qualitative bounds, under assumed bounded signals, show that beyond the first samples of a trip the information of the ELSTR stays bounded below if each trip excites its regressor. With exact data, the information of the LSTR decays in the directions that a converging identical task stops exciting.   The simulations cover six-link chains and three robots with unmodeled friction, under small variations of one motion, task families, payloads, and drifting friction. Specified before the runs, the LSTR and the ELSTR tracked significantly better than the strongest classical iterative learning control (ILC) in 45 and 44 of 48 conditions (46 and 48 at 240 repetitions). Of the three regulators, the LSTR was the most accurate in 33 (38 at 240).   Against the baseline hardest for it to beat, a self-tuning regulator that keeps its model and learns a reference offset, the ELSTR was better in 24, worse in 17, and level in 7.   While the plant or the task changed, the ELSTR's error over the first 20 repetitions and its worst repetition were significantly lower than the LSTR's in 33 and 31 of 38 conditions. At a payload step on the one robot where the LSTR exhibited a burst, the ELSTR and the H-ELSTR did not. At convergence the LSTR ended significantly lower in 22 of the 48 conditions, the ELSTR in 6.
+
+[Read the original at arXiv →](https://arxiv.org/abs/2612.15397v1)

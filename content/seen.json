@@ -202,6 +202,9 @@
     "arxiv:2612.35342v1",
     "arxiv:2612.39465v1",
     "arxiv:2612.39577v1",
+    "arxiv:2612.40881v1",
+    "arxiv:2612.41052v1",
+    "arxiv:2612.41121v1",
     "hackaday:https://hackaday.com/2026/08/27/rooftop-camper-for-roofless-vehicle/",
     "hackaday:https://hackaday.com/2026/08/27/running-multiple-linux-kernels-without-hypervisor/",
     "hackaday:https://hackaday.com/2026/08/27/support-bath-enables-an-epoxy-benchy/",
@@ -391,6 +394,8 @@
     "hackaday:https://hackaday.com/2026/12/21/used-motor-oil-is-not-an-ideal-fuel-but-it-works/",
     "hackaday:https://hackaday.com/2026/12/22/i-cast-a-very-small-lightning-bolt/",
     "hackaday:https://hackaday.com/2026/12/22/writing-to-minidiscs-from-your-browser-in-2026/",
+    "hackaday:https://hackaday.com/2026/12/24/c-portify-usb-b-replacement-that-fits/",
+    "hackaday:https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
     "nvd:CVE-2026-100835",
     "nvd:CVE-2026-100863",
     "nvd:CVE-2026-101351",
@@ -517,6 +522,7 @@
     "zephyr:v4.4.2",
     "zephyr:v4.4.2-rc1",
     "zephyr:v4.4.3",
-    "zephyr:v4.5.0"
+    "zephyr:v4.5.0",
+    "zephyr:v4.5.1"
   ]
 }

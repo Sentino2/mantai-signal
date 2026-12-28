@@ -1,0 +1,13 @@
+---
+title: "Adapting Strong Receding-Horizon Quadruped Stair Policies: Action Selection, Dynamics Identification, Tracking Compensation, and Capability Retention"
+date: 2026-12-24T11:33:17+00:00
+source: "arXiv"
+source_url: "https://arxiv.org/abs/2612.40820v1"
+ext_id: "arxiv:2612.40820v1"
+tags: ["hardware", "models"]
+summary: "Adapting a strong receding-horizon quadruped stair-climbing policy to out-of-distribution physical perturbations without eroding prior capability remains unresolved under strict survival contracts. Across more than 1.8 million simulated rollouts on a twelve-degree-of-freedom quadruped over two disjoint cohorts (an eight-source unconditioned fixed-source cohort and a sixteen-source dynamics-conditi"
+---
+
+Adapting a strong receding-horizon quadruped stair-climbing policy to out-of-distribution physical perturbations without eroding prior capability remains unresolved under strict survival contracts. Across more than 1.8 million simulated rollouts on a twelve-degree-of-freedom quadruped over two disjoint cohorts (an eight-source unconditioned fixed-source cohort and a sixteen-source dynamics-conditioned cohort), we isolate four adaptation mechanisms on one 50 Hz execution-constrained control stack: pre-contact action selection, recursive online dynamics identification via a learned local affine response model, actuation-level joint tracking-error lead compensation, and low-rank weight plasticity with nominal anchoring. On prior source stairs, structured short-horizon replanning lifts unseen completion from 59.38% to 89.94% (+30.57 pp), whereas 36,792 counterfactual branches show causal pre-contact selection fails across unseen geometries (-0.98 pp), and a twenty-four-episode nominal-anchored sidecar confines mean retention changes to -1.39 to -0.51 pp without establishing target gains. In the sixteen-source cohort, confirmatory stationary endpoints remain modest or near zero (P1 = +3.59 pp, 97.5% CI [-3.54, +10.45]; P2 = +0.05 pp, 97.5% CI [-1.65, +1.75]), while recursive random-walk filtering lowers abrupt switching error by 19.7% to 70.2% vs. cumulative filtering beneath a bounded frozen response surface. Under 0.70x proportional-gain degradation, all six online RL arms stall at 0.00% through 200 episodes, whereas known-gain tracking-error lead reaches 90.33% (pre-guard residual hook) and 95.41% (post-guard actuation). Finally, strengthening the joint nominal anchor restores 200-episode nominal retention from 88.31% to 98.00% (+9.69 pp) while reducing target completion from 13.40% to 6.93% (-6.47 pp).
+
+[Read the original at arXiv →](https://arxiv.org/abs/2612.40820v1)
